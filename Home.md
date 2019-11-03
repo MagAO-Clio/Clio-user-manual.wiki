@@ -1,9 +1,9 @@
-#Clio user manual
+# Clio user manual
 
-##Observing Pages
+## Observing Pages
 
-##Data Analysis Pages
+## Data Analysis Pages
 
-##Engineering Pages
+## Engineering Pages
 
-##Trouble-Shooting Pages
+## Trouble-Shooting Pages
