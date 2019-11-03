@@ -6,5 +6,6 @@
 ## Data Analysis Pages
 
 ## Engineering Pages
+* [Cooling Clio](https://github.com/MagAO-Clio/Clio-user-manual/wiki/Cooling-Clio)
 
 ## Trouble-Shooting Pages
