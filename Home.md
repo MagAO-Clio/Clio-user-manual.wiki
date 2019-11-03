@@ -2,6 +2,7 @@
 
 ## Observing Pages
 * [Camera Operation](https://github.com/MagAO-Clio/Clio-user-manual/wiki/Camera-Operation)
+* [Motors and Wheels](https://github.com/MagAO-Clio/Clio-user-manual/wiki/Motors-and-Wheels)
 
 ## Data Analysis Pages
 
