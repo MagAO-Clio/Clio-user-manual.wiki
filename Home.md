@@ -8,5 +8,6 @@
 
 ## Engineering Pages
 * [Cooling Clio](https://github.com/MagAO-Clio/Clio-user-manual/wiki/Cooling-Clio)
+* [Testing Clio at the start of the run](https://github.com/MagAO-Clio/Clio-user-manual/wiki/Testing-Clio-at-start-of-run)
 
 ## Trouble-Shooting Pages
