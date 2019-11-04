@@ -39,41 +39,75 @@ killall indiserver
 
 # Other things
 Change config file:
-``` ~/CLIO/config/clio_camera.conf ```
+```
+~/CLIO/config/clio_camera.conf
+```
 Restart the camera driver:
-	killall clio_camera
+```
+killall clio_camera
+```
 
 Restart INDIserver:
-	killall indiserver
+```
+killall indiserver
+```
+
 Restart webserver:
-	killall lighttpd
+```
+killall lighttpd
+```
+
 To just kill it and prevent restart:
-	touch /tmp/noindi
+```
+touch /tmp/noindi
+```
+
 To restart INDIserver:
 	Then you have to delete that file.
 
 To look at the INDI properties:
-	getINDI clio_sensors.*.*
+```
+getINDI clio_sensors.*.*
+```
+
 Monitoring mode:
-	getINDI -m -t 0 clio_sensors.*.*
+```
+getINDI -m -t 0 clio_sensors.*.*
+```
 How to monitor just the temperatures:
-	getINDI -m -t 0 clio_sensors.sensor_status.value
+```
+getINDI -m -t 0 clio_sensors.sensor_status.value
+```
 
 Look at clio sensors data:
-	tnf -i clio_sensors
+```
+tnf -i clio_sensors
+```
 
 To edit file:
-	gedit /opt/local/INDI/config/clio_sensors.conf &
-[Edit/Save/Close] Then:
-	killall clio_sensors
+```
+gedit /opt/local/INDI/config/clio_sensors.conf &
+```
+[Edit/Save/Close]
+Then:
+```
+killall clio_sensors
+```
 Then:
 	Refresh website
 
 Look at the XML:
-	getINDI -vvv -m -t 0 clio_sensors.sensor_status.*
+```
+getINDI -vvv -m -t 0 clio_sensors.sensor_status.*
+```
 
 Look at INDI properties
-	getINDI clio_camera.settings.*
-	getINDI clio_camera.settings.data_prefix
+```
+getINDI clio_camera.settings.*
+getINDI clio_camera.settings.data_prefix
+```
+
 Change INDI properties
-	setINDI clio_camera.settings.data_prefix=clio2_
+```
+setINDI clio_camera.settings.data_prefix=clio2_
+```
