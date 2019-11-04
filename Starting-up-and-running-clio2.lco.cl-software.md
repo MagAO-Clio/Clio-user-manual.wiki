@@ -1,3 +1,4 @@
+# How to start it up:
 
 ```
 ssh -Y clio2@clio2.lco.cl
@@ -14,4 +15,11 @@ firefox&
 [Type in to the URL bar:]
 localhost:8080
 [user: clio]
+```
+
+# How to check logs and INDI drivers:
+```
+ps -aef | grep -i indi
+cat /opt/local/INDI/logs/IS/2019-11-04.islog | grep motors
+cat /opt/local/INDI/logs/clio_motors/clio_motors_20191104.log 
 ```
