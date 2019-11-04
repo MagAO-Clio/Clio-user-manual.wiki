@@ -39,7 +39,7 @@ killall indiserver
 
 # Other things
 Change config file:
-	~/CLIO/config/clio_camera.conf
+``` ~/CLIO/config/clio_camera.conf ```
 Restart the camera driver:
 	killall clio_camera
 
