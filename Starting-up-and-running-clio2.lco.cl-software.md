@@ -23,3 +23,16 @@ ps -aef | grep -i indi
 cat /opt/local/INDI/logs/IS/2019-11-04.islog | grep motors
 cat /opt/local/INDI/logs/clio_motors/clio_motors_20191104.log 
 ```
+
+# How to STOP all INDI processes
+```
+touch /tmp/noindi
+killall indiserver
+```
+Note: "killall" could rather be named "restartall" because it first kills all processes and second re-starts all processes. But if you have written that 0-kB file to "/tmp/" called "noindi" by doing "touch /tmp/noindi" then the indiserver won't restart. (It looks in there first).
+
+# How to RESTART all INDI processes after stopping them with a noindi file
+```
+rm /tmp/noindi
+killall indiserver
+```
