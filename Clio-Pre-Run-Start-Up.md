@@ -13,3 +13,8 @@ For Testing Cameras and Motors
   Temperature Sensors (Lakeshore)
   Camera Fibers
   Pulizzis
+  Motors
+
+6. Check Camera will take images and actually saves them (all types of images)
+
+7. Move temp sensor, camera fibers, pulizzis, and motors to new computer to complete same tests
