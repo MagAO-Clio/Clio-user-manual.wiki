@@ -10,9 +10,9 @@ For Testing Cameras and Motors
 
 5. To test old computer need to move:
 
-  Temperature Sensors (Lakeshore)
-  Camera Fibers
-  Pulizzis
+  Temperature Sensors (Lakeshore),
+  Camera Fibers, 
+  Pulizzis, 
   Motors
 
 6. Check Camera will take images and actually saves them (all types of images)
