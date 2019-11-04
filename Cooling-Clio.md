@@ -1,13 +1,13 @@
-# Cooling Clio
+**Cooling Clio**
 
-## Before cooling
+*Before cooling
 2-3 days prior to arrival request that an instrument specialist at Magellan begin pumping down Clio
 
-##Clio Overview
+*Clio Overview
 When you arrive you will meet the Clio electrics rack, the Clio instrument, and the vacuum pump (which should be attached and still running). Now would also be a good time to locate liquid nitrogen, a hose, and a stinger for the cooling process. There should also be a red and black Clio toolbox nearby with Clio related tools. 
 Back of instrument has attach points, front has the entrance slit (dichroic).
 
-##Pre-Cooling
+*Pre-Cooling
 1) Attach the large large wrapped umbilical cord to the mid back of the instrument, which should be laying on the tray under the instrument. This will be accomplished with two Phillips head screws.
 
 2) Attach the temperature sensor cord, with many pins, push the cord in and screw it on until it locks
@@ -29,7 +29,7 @@ Back of instrument has attach points, front has the entrance slit (dichroic).
 
  8) You may need to move the fibers from the new computer (bottom) to the top old computer. (new is a backup). Here red is top black is bottom
  
-##Cooling 
+*Cooling 
 1) Cool-down takes <12hr, but should be completed at least 1 day ahead of time, to allow Clio to equilibrate
 
 2) Leave vacuum pump running
@@ -59,14 +59,26 @@ Back of instrument has attach points, front has the entrance slit (dichroic).
 
 13) After both the inner and outer vessels are at  <80K, begin pumping on the inner vessel using the solid nitrogen pump
 
-14) Put the Solid Nitrogen straw into the inner vessel and tighten lightly (enough to make seal)
+Turning on the Solid Nitrogen Pump
 
-15) Make sure cork stop is secured on top and attach the transparent hose from the umbilical to the SN2 tube and tighten the hose clamp
+1. Ensure Temperatures at are near 77K.
 
-16) Turn on the solid nitrogen pump on rack. Initially the tube at cryostat will ice up; after 30 minutes it will slowly melt
+2. Ensure vacuum value (black knob) is all the way closed and NW40 black was placed where the vacuum pump was attached.
 
-17) Final temperature will be ~55K for the inner vessel and ~80 K for the outer vessel
+3. Ensure cold switch engaged (CW)
 
-18) On the Lakeshore (same device as displays the temperature), set the heater set-point to 55K and enable the heater on low.
+Clio will now need to be moved from the auxiliary room to the platform of the telescope snd go into the telescope basement pump room and turn on the Clio pump. Make sure value on platform is closed before turning on pump in basement. Once Clio is on the platform:
+
+* Put the Solid Nitrogen straw into the inner vessel and tighten, enough to make a seal, and also keep the top piece pointing out over the instrument towards the telescope
+
+* Make sure cork stop is secured on top and attach the transparent hose from the umbilical to the SN2 tube and tighten the hose clamp
+
+* Turn on the solid nitrogen pump on rack. Initially the tube at cryostat will ice up; after 30 minutes it will slowly melt
+
+* Final temperature will be ~55K for the inner vessel and ~80 K for the outer vessel
+
+* On the Lakeshore (same device as displays the temperature), set the heater set-point to 55K and enable the heater on low.
 
 Note for observers: If the inner dewar is below 60K but hasn't reached 55K by the time the observing night begins, put the temperature set-point at whatever temperature Clio is at that time. It is better to have the Clio temperature be stable throughout the night than for it to reach 55K.
+
+
