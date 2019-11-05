@@ -25,5 +25,5 @@ Now when all are either attached to clio1 or clio2 you can check that processes 
 
 * Check that all 6 motors will all move as commanded 
 
-* Move temp sensor, camera fibers, pulizzis, and motors to new computer to complete same tests (software side of these tests at ....)
+* Move temp sensor, camera fibers, pulizzis, and motors to new computer to complete same tests (software side of these tests at [Starting up Clio software on clio1.lco.cl at start of run](https://github.com/MagAO-Clio/Clio-user-manual/wiki/Starting-up-Clio-software-on-clio1.lco.cl-at-start-of-run) and [Starting up and running clio2.lco.cl software](https://github.com/MagAO-Clio/Clio-user-manual/wiki/Starting-up-and-running-clio2.lco.cl-software)
 
