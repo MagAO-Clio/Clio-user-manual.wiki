@@ -38,6 +38,19 @@ killall indiserver
 ```
 
 # Other things
+## ds9
+* To start ds9 from terminal:
+```
+ds9-2012 &
+```
+* If ds9 not displaying images:
+```
+Could not send FITS file to Ds9; Error: DS9:ds9 /tmp/.xpa/DS9_ds9.15963 (XPA$ERROR Unable to load fits  stdin (DS9:ds9 /tmp/.xpa/DS9_ds9.15963)
+```
+
+Delete that file in /tmp/.xpa/
+
+
 Change config file:
 ```
 ~/CLIO/config/clio_camera.conf
@@ -60,10 +73,15 @@ killall lighttpd
 To just kill it and prevent restart:
 ```
 touch /tmp/noindi
+killall indiserver
 ```
 
 To restart INDIserver:
 	Then you have to delete that file.
+```
+rm /tmp/noindi
+killall indiserver
+```
 
 To look at the INDI properties:
 ```
