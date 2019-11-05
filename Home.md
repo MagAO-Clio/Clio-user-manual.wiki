@@ -8,7 +8,7 @@
 
 ## Engineering Pages
 * [Cooling Clio](https://github.com/MagAO-Clio/Clio-user-manual/wiki/Cooling-Clio)
-* [Clio Pre-Run Start Up](https://github.com/MagAO-Clio/Clio-user-manual/wiki/Clio-Pre-Run-Start-Up)
+* [Clio Computer Exchange](https://github.com/MagAO-Clio/Clio-user-manual/wiki/Clio-Computer-Exchange)
 * [Starting up and running clio1.lco.cl software](https://github.com/MagAO-Clio/Clio-user-manual/wiki/Starting-up-Clio-software-on-clio1.lco.cl-at-start-of-run)
 * [Starting up and running clio2.lco.cl software](https://github.com/MagAO-Clio/Clio-user-manual/wiki/Starting-up-and-running-clio2.lco.cl-software)
 
