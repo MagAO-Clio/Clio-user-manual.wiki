@@ -13,3 +13,4 @@
 * [Starting up and running clio2.lco.cl software](https://github.com/MagAO-Clio/Clio-user-manual/wiki/Starting-up-and-running-clio2.lco.cl-software)
 
 ## Trouble-Shooting Pages
+* [2019/11/05 clio2.lco.cl Cannot move Parker motors](https://github.com/MagAO-Clio/Clio-user-manual/wiki/2019-11-05-clio2.lco.cl-cannot-move-Parker-motors)
